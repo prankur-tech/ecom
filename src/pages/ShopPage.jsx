@@ -6,7 +6,7 @@ import { getSubcategory } from "../Redux/ActionCreators/SubcategoryActionCreator
 import { getBrand } from "../Redux/ActionCreators/BrandActionCreators"
 import { getProduct } from "../Redux/ActionCreators/ProductActionCreators"
 import { useDispatch, useSelector } from 'react-redux'
-import SingleProduct from '../Components/SingleProduct'
+import SingleProduct from "../Components/SingleProduct.jsx"
 
 const color = ["White", "Black", "Blue", "Orange", "Red", "Green", "Yellow", "Purple", "Pink", "Gray", "Violet", "N/A"]
 const size = ["XXXL", "XXL", "XL", "L", "MD", "SM", "XS", "NB", "24", "26", "28", "30", "32", "34", "36", "38", "40", "42", "44", "N/A"]

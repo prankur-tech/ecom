@@ -1,14 +1,15 @@
 import React from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import Navbar from './pages/Components/Navbar'
-import Footer from './pages/Components/Footer'
+
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 
 import HomePage from './pages/HomePage'
 import AboutPage from './pages/AboutPage'
 import ShopPage from './pages/ShopPage'
 import FeaturePage from './pages/FeaturePage'
 import FaqPage from './pages/FaqPage'
-import ContactUsPage from './pages/ContectUsPage'
+import ContactUsPage from './pages/ContactUsPage'
 import ErrorPage from './pages/ErrorPage'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import TermsAndConditionPolicy from './pages/TermsAndConditionsPolicy'
@@ -44,14 +45,16 @@ import AdminUpdateProductPage from './pages/Admin/Product/AdminUpdateProductPage
 
 import Product from './pages/Product'
 
+import LoginPage from './pages/User/LoginPage'
+import SignupPage from './pages/User/SignupPage'
+
 export default function App() {
   return (
     <>
       <BrowserRouter>
         <Navbar />
-
         <Routes>
-          <Route path='/' element={<HomePage />} />
+          <Route path='' element={<HomePage />} />
           <Route path='/about' element={<AboutPage />} />
           <Route path='/shop' element={<ShopPage />} />
           <Route path='/product/:id' element={<Product />} />
@@ -61,6 +64,12 @@ export default function App() {
           <Route path='/contactus' element={<ContactUsPage />} />
           <Route path='/privacy-policy' element={<PrivacyPolicy />} />
           <Route path='/tc' element={<TermsAndConditionPolicy />} />
+
+          <Route path='/login' element={<LoginPage />} />
+          <Route path='/signup' element={<SignupPage />} />
+
+          {/* User Routes */}
+
 
           {/* Admin Routes */}
           <Route path='/admin' element={<AdminHomePage />} />
@@ -91,9 +100,9 @@ export default function App() {
 
           <Route path='/admin/setting' element={<AdminSettingPage />} />
 
+
           <Route path='/*' element={<ErrorPage />} />
         </Routes>
-
         <Footer />
       </BrowserRouter>
     </>

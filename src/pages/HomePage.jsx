@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 import About from '../Components/About'
 import Feature from '../Components/Feature'
 import CustomerSupport from '../Components/CustomerSupport'
-import Products from '../Components/Products'
+import Products from '../Components/Product'
 import Testimonial from '../Components/Testimonial'
 
 import { getSetting } from "../Redux/ActionCreators/SettingActionCreators"
